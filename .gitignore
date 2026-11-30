@@ -1,0 +1,31 @@
+# Local diagnostic reports (may contain device serials)
+*.log
+diagnostico*
+report*
+*.txt
+!README.md
+
+# ADB credentials
+adbkey
+adbkey.pub
+.adb/
+
+# Firmware, backups and partition images
+*.ab
+*.img
+*.bin
+*.zip
+*.tgz
+*.tar
+*.gz
+*.bak
+*.dump
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
